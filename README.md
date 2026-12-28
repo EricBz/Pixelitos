@@ -1,19 +1,14 @@
 # Pixelitos 1.52
 
-Juego de seres de pixel, instalable como app (PWA).
+Un pequeño mundo habitado por seres de pixel, cuadrados y triángulos, cada uno con su propia red neuronal. Sienten hambre, sed, sueño y afecto, y deciden por sí mismos qué hacer. Te hablan con emojis, forman familias y aldeas, y con el tiempo crean leyes, religiones, economías, arte, construcciones e inventos. Experimentan con materiales, aprenden a escribir y dejan registros de lo que vivieron.
 
-## Publicar en GitHub Pages
-1. Creá un repositorio nuevo (con el plan gratuito tiene que ser público).
-2. En **Add file → Upload files**, subí todos estos archivos a la raíz (no la carpeta ni el ZIP) y confirmá con **Commit changes**.
-3. En **Settings → Pages**, elegí **Deploy from a branch**, rama `main`, carpeta `/ (root)`, y guardá.
-4. Esperá unos minutos y abrí `https://TU-USUARIO.github.io/TU-REPOSITORIO/`.
+Vos sos «la mano»: podés alimentarlos, plantar árboles, crear lagos y fuego, lanzar rayos, premiarlos o retarlos. Ellos pueden creer en vos, pedirte ayuda o dudar.
 
-## Instalar en Android
-Abrí esa dirección en Chrome y en el menú ⋮ elegí **Instalar app** o **Agregar a pantalla principal**.
+Funciona sin internet y la partida se guarda sola.
 
-## Traer tu partida anterior
-En la versión vieja: **💾 Copia → guardar**. En la app: **💾 Copia → cargar** ese archivo. Se hace una sola vez.
+## Cómo instalarlo (Android)
 
-## Actualizar
-Subí el `index.html` y el `sw.js` nuevos. La partida se conserva mientras la dirección sea la misma.
-Se pierde si borrás los datos del navegador con el que instalaste la app: guardá una copia cada tanto.
+1. Abrí la dirección del juego en Chrome.
+2. Tocá el menú **⋮**.
+3. Elegí **Instalar app** o **Agregar a pantalla principal**.
+4. Abrilo desde el ícono de Pixelitos.
